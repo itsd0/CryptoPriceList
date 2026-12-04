@@ -40,47 +40,47 @@ A self-updating cryptocurrency price table for your GitHub README. A scheduled G
 <tbody>
 <tr>
 <td><strong>Bitcoin</strong></td>
-<td align="right"><code>$51,516</code></td>
-<td align="right"><strong>-2.70%</strong></td>
-<td align="center">📉</td>
-<td align="center">DOWN</td>
+<td align="right"><code>$48,041</code></td>
+<td align="right"><strong>-10.86%</strong></td>
+<td align="center">💥</td>
+<td align="center">COLD</td>
 </tr>
 <tr>
 <td><strong>Ethereum</strong></td>
-<td align="right"><code>$1,572</code></td>
-<td align="right"><strong>+0.09%</strong></td>
-<td align="center">➖</td>
-<td align="center">FLAT</td>
+<td align="right"><code>$1,498</code></td>
+<td align="right"><strong>-8.73%</strong></td>
+<td align="center">💥</td>
+<td align="center">COLD</td>
 </tr>
 <tr>
 <td><strong>Litecoin</strong></td>
-<td align="right"><code>$39.12</code></td>
-<td align="right"><strong>-2.63%</strong></td>
-<td align="center">📉</td>
-<td align="center">DOWN</td>
+<td align="right"><code>$36.82</code></td>
+<td align="right"><strong>-9.55%</strong></td>
+<td align="center">💥</td>
+<td align="center">COLD</td>
 </tr>
 <tr>
 <td><strong>Solana</strong></td>
-<td align="right"><code>$65.14</code></td>
-<td align="right"><strong>-2.05%</strong></td>
-<td align="center">📉</td>
-<td align="center">DOWN</td>
+<td align="right"><code>$60.45</code></td>
+<td align="right"><strong>-14.13%</strong></td>
+<td align="center">💥</td>
+<td align="center">COLD</td>
 </tr>
 <tr>
 <td><strong>Cardano</strong></td>
-<td align="right"><code>$0.1388</code></td>
-<td align="right"><strong>-2.17%</strong></td>
-<td align="center">📉</td>
-<td align="center">DOWN</td>
+<td align="right"><code>$0.1318</code></td>
+<td align="right"><strong>-7.32%</strong></td>
+<td align="center">💥</td>
+<td align="center">COLD</td>
 </tr>
 </tbody>
 </table>
 
 ---
 
-**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** -1.89%  
-**🕐 Data as of:** 2026-12-04 14:44 UTC | **🔄 Refreshed hourly (best effort)**  
-**🤖 Last checked:** 2026-12-04 14:44 UTC
+**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** -10.12%  
+**🕐 Data as of:** 2026-12-04 22:28 UTC | **🔄 Refreshed hourly (best effort)**  
+**🤖 Last checked:** 2026-12-04 22:28 UTC
 
 *Data provided by [CoinGecko API](https://www.coingecko.com/en/api) 🦎*
 
