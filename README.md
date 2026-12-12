@@ -40,47 +40,47 @@ A self-updating cryptocurrency price table for your GitHub README. A scheduled G
 <tbody>
 <tr>
 <td><strong>Bitcoin</strong></td>
-<td align="right"><code>$47,505</code></td>
-<td align="right"><strong>+1.87%</strong></td>
+<td align="right"><code>$47,995</code></td>
+<td align="right"><strong>+2.82%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Ethereum</strong></td>
-<td align="right"><code>$1,458</code></td>
-<td align="right"><strong>+0.87%</strong></td>
+<td align="right"><code>$1,467</code></td>
+<td align="right"><strong>+1.71%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Litecoin</strong></td>
-<td align="right"><code>$38.39</code></td>
-<td align="right"><strong>+4.83%</strong></td>
+<td align="right"><code>$39.76</code></td>
+<td align="right"><strong>+2.41%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Solana</strong></td>
-<td align="right"><code>$57.87</code></td>
-<td align="right"><strong>+0.54%</strong></td>
+<td align="right"><code>$57.57</code></td>
+<td align="right"><strong>+1.15%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Cardano</strong></td>
-<td align="right"><code>$0.1261</code></td>
-<td align="right"><strong>+0.93%</strong></td>
-<td align="center">📈</td>
-<td align="center">UP</td>
+<td align="right"><code>$0.1246</code></td>
+<td align="right"><strong>-0.41%</strong></td>
+<td align="center">➖</td>
+<td align="center">FLAT</td>
 </tr>
 </tbody>
 </table>
 
 ---
 
-**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** +1.81%  
-**🕐 Data as of:** 2026-12-12 05:49 UTC | **🔄 Refreshed hourly (best effort)**  
-**🤖 Last checked:** 2026-12-12 05:49 UTC
+**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** +1.54%  
+**🕐 Data as of:** 2026-12-12 22:01 UTC | **🔄 Refreshed hourly (best effort)**  
+**🤖 Last checked:** 2026-12-12 22:01 UTC
 
 *Data provided by [CoinGecko API](https://www.coingecko.com/en/api) 🦎*
 
