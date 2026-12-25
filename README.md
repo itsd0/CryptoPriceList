@@ -40,36 +40,36 @@ A self-updating cryptocurrency price table for your GitHub README. A scheduled G
 <tbody>
 <tr>
 <td><strong>Bitcoin</strong></td>
-<td align="right"><code>$49,137</code></td>
-<td align="right"><strong>+4.62%</strong></td>
+<td align="right"><code>$49,703</code></td>
+<td align="right"><strong>+4.09%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Ethereum</strong></td>
-<td align="right"><code>$1,558</code></td>
-<td align="right"><strong>+2.18%</strong></td>
+<td align="right"><code>$1,574</code></td>
+<td align="right"><strong>+1.97%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Litecoin</strong></td>
-<td align="right"><code>$42.53</code></td>
-<td align="right"><strong>+0.84%</strong></td>
+<td align="right"><code>$42.55</code></td>
+<td align="right"><strong>+0.57%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Solana</strong></td>
-<td align="right"><code>$61.09</code></td>
-<td align="right"><strong>+3.43%</strong></td>
+<td align="right"><code>$61.70</code></td>
+<td align="right"><strong>+3.51%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Cardano</strong></td>
-<td align="right"><code>$0.1307</code></td>
-<td align="right"><strong>+2.32%</strong></td>
+<td align="right"><code>$0.1327</code></td>
+<td align="right"><strong>+3.04%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
@@ -78,9 +78,9 @@ A self-updating cryptocurrency price table for your GitHub README. A scheduled G
 
 ---
 
-**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** +2.68%  
-**🕐 Data as of:** 2026-12-25 00:10 UTC | **🔄 Refreshed hourly (best effort)**  
-**🤖 Last checked:** 2026-12-25 00:11 UTC
+**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** +2.64%  
+**🕐 Data as of:** 2026-12-25 05:53 UTC | **🔄 Refreshed hourly (best effort)**  
+**🤖 Last checked:** 2026-12-25 05:53 UTC
 
 *Data provided by [CoinGecko API](https://www.coingecko.com/en/api) 🦎*
 
