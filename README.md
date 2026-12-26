@@ -40,47 +40,47 @@ A self-updating cryptocurrency price table for your GitHub README. A scheduled G
 <tbody>
 <tr>
 <td><strong>Bitcoin</strong></td>
-<td align="right"><code>$49,880</code></td>
-<td align="right"><strong>+1.27%</strong></td>
-<td align="center">📈</td>
-<td align="center">UP</td>
+<td align="right"><code>$48,978</code></td>
+<td align="right"><strong>-1.51%</strong></td>
+<td align="center">📉</td>
+<td align="center">DOWN</td>
 </tr>
 <tr>
 <td><strong>Ethereum</strong></td>
-<td align="right"><code>$1,590</code></td>
-<td align="right"><strong>+1.74%</strong></td>
-<td align="center">📈</td>
-<td align="center">UP</td>
+<td align="right"><code>$1,559</code></td>
+<td align="right"><strong>-1.00%</strong></td>
+<td align="center">📉</td>
+<td align="center">DOWN</td>
 </tr>
 <tr>
 <td><strong>Litecoin</strong></td>
-<td align="right"><code>$42.18</code></td>
-<td align="right"><strong>-0.95%</strong></td>
+<td align="right"><code>$41.56</code></td>
+<td align="right"><strong>-2.33%</strong></td>
 <td align="center">📉</td>
 <td align="center">DOWN</td>
 </tr>
 <tr>
 <td><strong>Solana</strong></td>
-<td align="right"><code>$61.42</code></td>
-<td align="right"><strong>+0.18%</strong></td>
-<td align="center">➖</td>
-<td align="center">FLAT</td>
+<td align="right"><code>$59.86</code></td>
+<td align="right"><strong>-2.94%</strong></td>
+<td align="center">📉</td>
+<td align="center">DOWN</td>
 </tr>
 <tr>
 <td><strong>Cardano</strong></td>
-<td align="right"><code>$0.1308</code></td>
-<td align="right"><strong>-0.33%</strong></td>
-<td align="center">➖</td>
-<td align="center">FLAT</td>
+<td align="right"><code>$0.1278</code></td>
+<td align="right"><strong>-3.57%</strong></td>
+<td align="center">📉</td>
+<td align="center">DOWN</td>
 </tr>
 </tbody>
 </table>
 
 ---
 
-**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** +0.38%  
-**🕐 Data as of:** 2026-12-25 23:56 UTC | **🔄 Refreshed hourly (best effort)**  
-**🤖 Last checked:** 2026-12-25 23:56 UTC
+**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** -2.27%  
+**🕐 Data as of:** 2026-12-26 05:45 UTC | **🔄 Refreshed hourly (best effort)**  
+**🤖 Last checked:** 2026-12-26 05:46 UTC
 
 *Data provided by [CoinGecko API](https://www.coingecko.com/en/api) 🦎*
 
