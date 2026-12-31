@@ -40,47 +40,47 @@ A self-updating cryptocurrency price table for your GitHub README. A scheduled G
 <tbody>
 <tr>
 <td><strong>Bitcoin</strong></td>
-<td align="right"><code>$50,859</code></td>
-<td align="right"><strong>+6.08%</strong></td>
-<td align="center">🚀</td>
-<td align="center">HOT</td>
+<td align="right"><code>$50,941</code></td>
+<td align="right"><strong>+4.77%</strong></td>
+<td align="center">📈</td>
+<td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Ethereum</strong></td>
-<td align="right"><code>$1,643</code></td>
-<td align="right"><strong>+6.76%</strong></td>
-<td align="center">🚀</td>
-<td align="center">HOT</td>
+<td align="right"><code>$1,633</code></td>
+<td align="right"><strong>+3.79%</strong></td>
+<td align="center">📈</td>
+<td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Litecoin</strong></td>
-<td align="right"><code>$40.99</code></td>
-<td align="right"><strong>+4.01%</strong></td>
+<td align="right"><code>$41.36</code></td>
+<td align="right"><strong>+3.89%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Solana</strong></td>
-<td align="right"><code>$61.18</code></td>
-<td align="right"><strong>+3.28%</strong></td>
+<td align="right"><code>$60.76</code></td>
+<td align="right"><strong>+0.91%</strong></td>
 <td align="center">📈</td>
 <td align="center">UP</td>
 </tr>
 <tr>
 <td><strong>Cardano</strong></td>
-<td align="right"><code>$0.1292</code></td>
-<td align="right"><strong>+5.68%</strong></td>
-<td align="center">🚀</td>
-<td align="center">HOT</td>
+<td align="right"><code>$0.1293</code></td>
+<td align="right"><strong>+3.86%</strong></td>
+<td align="center">📈</td>
+<td align="center">UP</td>
 </tr>
 </tbody>
 </table>
 
 ---
 
-**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** +5.16%  
-**🕐 Data as of:** 2026-12-31 02:37 UTC | **🔄 Refreshed hourly (best effort)**  
-**🤖 Last checked:** 2026-12-31 02:37 UTC
+**📊 Market Summary:** 5/5 coins tracked | **📈 Avg 24h Change:** +3.44%  
+**🕐 Data as of:** 2026-12-31 10:43 UTC | **🔄 Refreshed hourly (best effort)**  
+**🤖 Last checked:** 2026-12-31 10:44 UTC
 
 *Data provided by [CoinGecko API](https://www.coingecko.com/en/api) 🦎*
 
